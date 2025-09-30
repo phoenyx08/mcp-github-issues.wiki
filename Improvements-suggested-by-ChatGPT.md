@@ -6,7 +6,7 @@ Here are things I think could be improved, or risks to consider:
 
    * Since this server manipulates GitHub issues, the token you provide should have as **minimal permissions** as necessary (least privilege).
    * Be careful about exposing this server to untrusted clients. If someone can invoke the tool endpoint, they might craft malicious inputs (e.g. prompt injection or unintended updates).
-   * There is a known vulnerability in some MCP/GitHub integrations (public issues can carry malicious payloads) where private data is leaked if the LLM is tricked. ([[Invariant Labs](https://invariantlabs.ai/blog/mcp-github-vulnerability?utm_source=chatgpt.com)][1])
+   * There is a known vulnerability in some MCP/GitHub integrations (public issues can carry malicious payloads) where private data is leaked if the LLM is tricked.
    * Make sure to validate/whitelist which operations are allowed, sanitize inputs, and possibly add confirmation for destructive operations.
 
 2. **Tool coverage & completeness**
